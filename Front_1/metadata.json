@@ -1,0 +1,6 @@
+{
+  "name": "Vellum — Professional CV & Resume Builder",
+  "description": "Craft ATS-friendly, editorial-grade resumes and cover letters with live A4 preview, customizable templates, and structured section editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
